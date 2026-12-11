@@ -88,6 +88,10 @@ public class BrowserHistorySimulation {
             case 4:
                 browser.showCurrentPage();
                 break;
+                
+            case 5:
+                System.out.println("Existing browser....");
+                return;
            }
     	}
     }
