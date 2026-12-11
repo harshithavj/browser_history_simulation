@@ -42,6 +42,11 @@ public class BrowserHistorySimulation {
         }
     }
     
+    
+    void showCurrentPage() {
+        System.out.println("current Page : " + currentPage);
+    }
+    
     public static void main(String[] args) {
     	
     	Scanner scanner = new Scanner(System.in);
@@ -71,15 +76,17 @@ public class BrowserHistorySimulation {
                 String url = scanner.nextLine();
                 browser.visitPage(url);
                 break;
-                
-                
+                  
             case 2:
             	browser.goBack();
             	break;
             	
-            	
             case 3:
                 browser.goForward();
+                break;
+                
+            case 4:
+                browser.showCurrentPage();
                 break;
            }
     	}
