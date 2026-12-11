@@ -77,6 +77,3 @@ Enter your choice:
 - IDE: Eclipse
 - Concepts: Java Collections Framework
 
-## Author
-
-Java Programming Mini Project
