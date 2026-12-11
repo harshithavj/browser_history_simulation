@@ -6,15 +6,30 @@ import java.util.ListIterator;
 import java.util.Scanner;
 
 public class BrowserHistorySimulation {
+	LinkedList<String> list = new LinkedList<>();
+    Scanner scanner = new Scanner(System.in);
+    ListIterator<String> listItr = list.listIterator();
+    
+    String currentPage = null;
 
+    void visitPage(String url) {
+    	
+    	while (listItr.hasNext()) {
+    	    listItr.next();
+    	    listItr.remove();
+    	}
+    	
+        listItr.add(url);
+        currentPage = url;
+        System.out.println("Visited " + url);
+    }
+    
+    
     public static void main(String[] args) {
 
-        LinkedList<String> list = new LinkedList<>();
-        Scanner scanner = new Scanner(System.in);
-        ListIterator<String> listItr = list.listIterator();
-
+ 
         System.out.println("************************");
-        System.out.println("Mini Project - Browser History Simulation");
+        System.out.println("Browser History Simulation");
         System.out.println("************************");
 
         System.out.println("\n ------ Browser Menu------");
@@ -30,7 +45,8 @@ public class BrowserHistorySimulation {
             case 1:
                 System.out.println("Enter URL : ");
                 String url = scanner.nextLine();
-                
+                browser.visitPage(url);
+                break;
         }
 }
 }
