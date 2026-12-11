@@ -69,6 +69,8 @@ public class BrowserHistorySimulation {
         
            System.out.println("Enter your choice: ");
            int choice = scanner.nextInt();
+           scanner.nextLine();
+           
            switch (choice) {
            
             case 1:
@@ -92,6 +94,10 @@ public class BrowserHistorySimulation {
             case 5:
                 System.out.println("Existing browser....");
                 return;
+                
+            default:
+                System.out.println("Invalid choice... please try again...");
+
            }
     	}
     }
