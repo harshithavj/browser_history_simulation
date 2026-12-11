@@ -64,7 +64,7 @@ public class BrowserHistorySimulation {
            System.out.println("2. Go Back");
            System.out.println("3. Go Forward");
            System.out.println("4. Show Current Page");
-           System.out.println("4. Exit");
+           System.out.println("5. Exit");
         
         
            System.out.println("Enter your choice: ");
